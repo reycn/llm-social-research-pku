@@ -1,6 +1,6 @@
 Slides for *Responsibly Deploy AI in Quantitative Social Research*, shared at PHBS.
 
-## Nov 7, 2026, In-class demo, National University of Singapore
+## Nov 7, 2026, In-class demo for Communication students, National University of Singapore
 - [English slides](./demo/main.pdf)
 
 
@@ -8,7 +8,7 @@ Slides for *Responsibly Deploy AI in Quantitative Social Research*, shared at PH
 - [English slides](./slides/main.pdf)
 
 
-## Nov 5, 2026, Peking University
+## Nov 5, 2026, module sector for Communication students, Peking University
 - [English slides](./slides/main.pdf)
 - [中文幻灯片](./slides-zh/main.pdf)
 
