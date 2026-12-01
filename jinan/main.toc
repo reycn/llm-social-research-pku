@@ -3,5 +3,5 @@
 \beamer@sectionintoc {3}{大语言模型}{13}{0}{3}
 \beamer@sectionintoc {4}{负责任地使用}{32}{0}{4}
 \beamer@sectionintoc {5}{要点总结}{40}{0}{5}
-\beamer@sectionintoc {6}{资源}{43}{0}{6}
-\beamer@sectionintoc {7}{参考文献}{47}{0}{7}
+\beamer@sectionintoc {6}{资源}{42}{0}{6}
+\beamer@sectionintoc {7}{参考文献}{46}{0}{7}
