@@ -78,45 +78,6 @@
       \verb https://osf.io/download/yaq29
       \endverb
     \endentry
-    \entry{angrist2009mostly}{book}{}{}
-      \name{author}{2}{}{%
-        {{un=0,uniquepart=base,hash=ee326f34eea24952d04c41cef1771bfc}{%
-           family={Angrist},
-           familyi={A\bibinitperiod},
-           given={Joshua\bibnamedelima D.},
-           giveni={J\bibinitperiod\bibinitdelim D\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=a371aa94a6e25bcbee7d55da6003fbe6}{%
-           family={Pischke},
-           familyi={P\bibinitperiod},
-           given={Jörn-Steffen},
-           giveni={J\bibinithyphendelim S\bibinitperiod},
-           givenun=0}}%
-      }
-      \list{publisher}{1}{%
-        {Princeton university press}%
-      }
-      \strng{namehash}{3a5c15818fc709fb8d1d7a4e9b97e05e}
-      \strng{fullhash}{3a5c15818fc709fb8d1d7a4e9b97e05e}
-      \strng{fullhashraw}{3a5c15818fc709fb8d1d7a4e9b97e05e}
-      \strng{bibnamehash}{3a5c15818fc709fb8d1d7a4e9b97e05e}
-      \strng{authorbibnamehash}{3a5c15818fc709fb8d1d7a4e9b97e05e}
-      \strng{authornamehash}{3a5c15818fc709fb8d1d7a4e9b97e05e}
-      \strng{authorfullhash}{3a5c15818fc709fb8d1d7a4e9b97e05e}
-      \strng{authorfullhashraw}{3a5c15818fc709fb8d1d7a4e9b97e05e}
-      \field{sortinit}{A}
-      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \true{uniqueprimaryauthor}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{shorttitle}
-      \field{langid}{american}
-      \field{shorttitle}{Mostly Harmless Econometrics}
-      \field{title}{Mostly Harmless Econometrics: {{An}} Empiricist's Companion}
-      \field{year}{2009}
-      \field{dateera}{ce}
-    \endentry
     \entry{argyle2023leveraging}{article}{}{}
       \name{author}{8}{ul=2}{%
         {{un=0,uniquepart=base,hash=0a9f2664192dc7787298765ed812cd79}{%
@@ -5005,45 +4966,6 @@
       \verb{url}
       \verb https://osf.io/download/yaq29
       \endverb
-    \endentry
-    \entry{angrist2009mostly}{book}{}{}
-      \name{author}{2}{}{%
-        {{un=0,uniquepart=base,hash=ee326f34eea24952d04c41cef1771bfc}{%
-           family={Angrist},
-           familyi={A\bibinitperiod},
-           given={Joshua\bibnamedelima D.},
-           giveni={J\bibinitperiod\bibinitdelim D\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=a371aa94a6e25bcbee7d55da6003fbe6}{%
-           family={Pischke},
-           familyi={P\bibinitperiod},
-           given={Jörn-Steffen},
-           giveni={J\bibinithyphendelim S\bibinitperiod},
-           givenun=0}}%
-      }
-      \list{publisher}{1}{%
-        {Princeton university press}%
-      }
-      \strng{namehash}{3a5c15818fc709fb8d1d7a4e9b97e05e}
-      \strng{fullhash}{3a5c15818fc709fb8d1d7a4e9b97e05e}
-      \strng{fullhashraw}{3a5c15818fc709fb8d1d7a4e9b97e05e}
-      \strng{bibnamehash}{3a5c15818fc709fb8d1d7a4e9b97e05e}
-      \strng{authorbibnamehash}{3a5c15818fc709fb8d1d7a4e9b97e05e}
-      \strng{authornamehash}{3a5c15818fc709fb8d1d7a4e9b97e05e}
-      \strng{authorfullhash}{3a5c15818fc709fb8d1d7a4e9b97e05e}
-      \strng{authorfullhashraw}{3a5c15818fc709fb8d1d7a4e9b97e05e}
-      \field{sortinit}{A}
-      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \true{uniqueprimaryauthor}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{shorttitle}
-      \field{langid}{american}
-      \field{shorttitle}{Mostly Harmless Econometrics}
-      \field{title}{Mostly Harmless Econometrics: {{An}} Empiricist's Companion}
-      \field{year}{2009}
-      \field{dateera}{ce}
     \endentry
     \entry{argyle2023leveraging}{article}{}{}
       \name{author}{8}{ul=2}{%
